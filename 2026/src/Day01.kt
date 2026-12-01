@@ -1,5 +1,5 @@
 fun main() {
-    val input = readInput("Day01-26")
+    val input = readInput("Day01")
     val map: MutableMap<Int,Int> = mutableMapOf()
     input.forEach {
         val value = it.toInt()

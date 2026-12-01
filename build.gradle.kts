@@ -9,6 +9,9 @@ subprojects {
     configure<KotlinJvmProjectExtension> {
         sourceSets["main"].kotlin.srcDir("src")
     }
+    configure<JavaPluginExtension> {
+        sourceSets["main"].java.srcDir("src")
+    }
     if (name != "common") {
         dependencies { "implementation"(project(":common")) }
     }

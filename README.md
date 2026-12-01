@@ -1,4 +1,4 @@
-# Advent of Code (2024, 2025, 2026)
+# Advent of Code (2022, 2024, 2025, 2026)
 
 Welcome to the Advent of Code[^aoc] Kotlin project created by [alfonsoristorato][github] using the [Advent of Code Kotlin Template][template] delivered by JetBrains.
 

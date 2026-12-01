@@ -6,4 +6,4 @@ dependencyResolutionManagement {
     }
 }
 
-include("common", "2024", "2025", "2026")
+include("common", "2022", "2024", "2025", "2026")

@@ -11,6 +11,7 @@ subprojects {
     }
     configure<JavaPluginExtension> {
         sourceSets["main"].java.srcDir("src")
+        sourceSets["main"].resources.srcDir("src").include("**/*.txt")
     }
     if (name != "common") {
         dependencies { "implementation"(project(":common")) }
